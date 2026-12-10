@@ -1,0 +1,18 @@
+venv/
+.env
+__pycache__/
+*.pyc
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Personal resume/test PDFs
+*.pdf
+
+# IDE files
+.vscode/
